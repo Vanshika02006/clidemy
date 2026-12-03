@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CliDemy – The Climate Academy for Little Explorers</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="CliDemy is a fun, visual way for children aged 3–8 to explore climate science with Riya: short cartoons, 30-second quizzes, games and planet missions." />
+  <meta name="theme-color" content="#8ED9FF" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="index">
+  <main id="main">
+    <!-- ============ HERO (3D) ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="sky" aria-hidden="true">
+        <div class="sun" data-parallax="-0.15"><div class="sun__face">◕‿◕</div></div>
+        <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div>
+        <span class="float f1">🦋</span><span class="float f2">🍃</span><span class="float f3">🐝</span><span class="float f4">⭐</span>
+      </div>
+
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="pill">🌍 The Climate Academy <b>Ages 3–8</b></p>
+          <h1 id="heroTitle">
+            <span class="line"><span>Little explorers,</span></span>
+            <span class="line"><span class="rainbow">BIG planet!</span></span>
+          </h1>
+          <p class="hero__lead">
+            Shrink down with <strong>Riya</strong> to meet super microbes, sunny cities and zippy electric cars,
+            then play games and earn stars for helping our planet.
+          </p>
+          <div class="hero__cta">
+            <a href="worlds.html" class="btn btn--sun btn--lg">Let's Explore! 🚀</a>
+            <a href="play.html" class="btn btn--ghost btn--lg">🎮 Play a game</a>
+          </div>
+          <button class="read-aloud" data-say="Hi! I'm Riya. Let's explore our big, beautiful planet together! Spin the Earth, or tap Let's Explore to start your adventure.">🔊 Tap to hear Riya</button>
+          <ul class="hero__badges">
+            <li><span>🎬</span> Short cartoon episodes</li>
+            <li><span>⏱️</span> 30-second quizzes</li>
+            <li><span>🔬</span> Real science, never scary</li>
+          </ul>
+        </div>
+
+        <div class="hero__art">
+          <div class="earth3d" id="earth3d" aria-label="A 3D cartoon Earth with trees, wind turbines and an electric car. Drag to spin it." role="img"></div>
+          <svg class="earth-fallback" viewBox="0 0 300 300" aria-hidden="true">
+            <circle cx="150" cy="150" r="140" fill="#3BA3EE"/>
+            <path d="M60 110c20-30 60-35 75-15s5 40 30 45 30 35 10 50-60 20-85 0-50-50-30-80z" fill="#4CC777"/>
+            <path d="M190 55c30 5 55 30 60 60-20 5-40-5-50-20s-25-25-10-40z" fill="#4CC777"/>
+            <circle cx="120" cy="160" r="10" fill="#1F2A44"/><circle cx="185" cy="160" r="10" fill="#1F2A44"/>
+            <path d="M130 190q22 22 45 0" stroke="#1F2A44" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </svg>
+          <span class="earth-hint">👆 Drag to spin · tap to tickle!</span>
+          <div class="riya-hero">
+            <div class="bubble" id="heroBubble">Hi<span data-name-greet></span>! I'm Riya 👋</div>
+            <svg class="riya" viewBox="0 0 160 200" role="img" aria-label="Riya, your climate guide">
+              <circle cx="80" cy="62" r="46" fill="#2B1B17"/><circle cx="80" cy="16" r="16" fill="#2B1B17"/><circle cx="80" cy="14" r="6" fill="#FF6B9D"/>
+              <path d="M38 200c0-45 18-75 42-75s42 30 42 75z" fill="#3DBE6E"/>
+              <path d="M70 150l10 12 10-12" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="80" cy="72" r="38" fill="#B9774E"/>
+              <path d="M42 62c6-30 70-34 76 0-14-12-30-16-38-6-10-10-26-6-38 6z" fill="#2B1B17"/>
+              <ellipse cx="66" cy="76" rx="5" ry="6.5" fill="#1F2A44"/><ellipse cx="94" cy="76" rx="5" ry="6.5" fill="#1F2A44"/>
+              <circle cx="68" cy="73" r="1.8" fill="#fff"/><circle cx="96" cy="73" r="1.8" fill="#fff"/>
+              <circle cx="56" cy="88" r="6" fill="#FF8FA3" opacity=".55"/><circle cx="104" cy="88" r="6" fill="#FF8FA3" opacity=".55"/>
+              <path d="M70 92q10 10 20 0" stroke="#1F2A44" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+              <g class="riya__arm"><path d="M118 150c12-10 18-28 16-42" stroke="#B9774E" stroke-width="13" stroke-linecap="round" fill="none"/><circle cx="134" cy="104" r="9" fill="#B9774E"/></g>
+              <g transform="translate(14 128) rotate(-20)"><circle cx="14" cy="14" r="13" fill="#CFEFFF" stroke="#FFC93C" stroke-width="5"/><rect x="11" y="27" width="6" height="22" rx="3" fill="#FFC93C"/></g>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <a href="#ages" class="scroll-hint" aria-label="Scroll down"><span></span>Scroll to explore</a>
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60c120 40 240 40 360 10S600 0 720 30s240 60 360 40 240-40 360-20v70H0z" fill="#FFF8EC"/>
+      </svg>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>🦠 Super Microbes</span><span>☀️ Sunshine Power</span><span>⚡ Electric Cars</span><span>🪱 Wiggly Earthworms</span><span>🐋 Happy Whales</span><span>🍌 Banana-Peel Magic</span><span>🔋 Batteries</span><span>🌱 Compost</span>
+        <span>🦠 Super Microbes</span><span>☀️ Sunshine Power</span><span>⚡ Electric Cars</span><span>🪱 Wiggly Earthworms</span><span>🐋 Happy Whales</span><span>🍌 Banana-Peel Magic</span><span>🔋 Batteries</span><span>🌱 Compost</span>
+      </div>
+    </div>
+
+    <!-- ============ AGE PICKER ============ -->
+    <section class="ages wrap center" id="ages" aria-labelledby="agesTitle">
+      <p class="eyebrow" data-reveal="pop">👋 Let's get started</p>
+      <h2 id="agesTitle" class="title" data-reveal="up">How old is your <span class="squiggle">explorer</span>?</h2>
+      <p class="sub" data-reveal="up">Pick an age and Riya will show the best place to start.</p>
+      <div class="ages__row" role="tablist" data-stagger="pop">
+        <button class="age-card age-card--sprout is-active" role="tab" aria-selected="true" data-age="sprouts">
+          <span class="age-card__emoji">🌱</span><span class="age-card__name">Little Sprouts</span><span class="age-card__age">Ages 3–5</span>
+        </button>
+        <button class="age-card age-card--explorer" role="tab" aria-selected="false" data-age="explorers">
+          <span class="age-card__emoji">🔭</span><span class="age-card__name">Young Explorers</span><span class="age-card__age">Ages 6–8</span>
+        </button>
+      </div>
+      <div class="ages__panel" id="agePanel" aria-live="polite"></div>
+    </section>
+
+    <!-- ============ WORLDS ============ -->
+    <section class="section" id="worlds" aria-labelledby="worldsTitle">
+      <div class="wrap">
+        <div class="center">
+          <p class="eyebrow" data-reveal="pop">🗺️ The CliDemy Map</p>
+          <h2 id="worldsTitle" class="title" data-reveal="up">Choose your Miniature World</h2>
+          <p class="sub" data-reveal="up">Each world is a set of short animated episodes. Watch them, tick them off, and earn a badge!</p>
+        </div>
+        <div class="world-grid" id="worldGrid" data-stagger="tilt"></div>
+        <div class="band3d" data-reveal="zoom">
+          <div>
+            <h3>✈️ Fly over the worlds in 3D!</h3>
+            <p>Scroll to soar across Microbes Forest, Solar City and EV Street.</p>
+          </div>
+          <a href="worlds.html" class="btn btn--sun btn--lg">Take off! 🛫</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MEET RIYA ============ -->
+    <section class="section riya-sec" id="riya" aria-labelledby="riyaTitle">
+      <div class="wrap riya-grid">
+        <div class="riya-card" data-reveal="left">
+          <div class="riya-card__portrait" id="riyaPortrait"></div>
+          <div class="bubble bubble--big" id="riyaFact">I always ask “Why?” and “How?” 🤔</div>
+          <div class="riya-card__actions">
+            <button class="btn btn--sun" id="factBtn">Tell me a fun fact! ✨</button>
+            <button class="read-aloud" id="factSay">🔊 Read it to me</button>
+          </div>
+        </div>
+        <div data-reveal="right">
+          <p class="eyebrow">👧 Your guide</p>
+          <h2 id="riyaTitle" class="title">Meet Riya &amp; Dr.&nbsp;Root</h2>
+          <p class="sub">Riya is a curious kid who never stops asking questions. With her friend Dr. Root, she shrinks down
+            to explore the tiny worlds that keep our planet healthy.</p>
+          <ul class="traits" data-stagger="up">
+            <li class="trait t1"><span>🔍</span><div><b>Curious</b>Always asks “Why?” and “How?”</div></li>
+            <li class="trait t2"><span>🌿</span><div><b>Loves Nature</b>Cares for every bee, tree and whale</div></li>
+            <li class="trait t3"><span>🧪</span><div><b>Loves Science</b>Real evidence, never scary</div></li>
+            <li class="trait t4"><span>🎮</span><div><b>Learning is Fun</b>Stories, games and quizzes</div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section wrap center" id="how" aria-labelledby="howTitle">
+      <p class="eyebrow" data-reveal="pop">✨ How learning works</p>
+      <h2 id="howTitle" class="title" data-reveal="up">Watch. Play. Do!</h2>
+      <p class="sub" data-reveal="up">Three tiny steps that turn screen time into planet time.</p>
+      <ol class="steps" data-stagger="up">
+        <li class="step step--1"><div class="step__num">1</div><div class="step__icon">🎬</div><h3>Watch</h3><p>A short, colourful cartoon with Riya and Dr. Root explains one big idea.</p></li>
+        <li class="step step--2"><div class="step__num">2</div><div class="step__icon">🧩</div><h3>Play</h3><p>A 30-second quiz or game checks what your child remembers, with lots of cheering!</p></li>
+        <li class="step step--3"><div class="step__num">3</div><div class="step__icon">🌻</div><h3>Do</h3><p>A small planet mission at home: save a banana peel, switch off a light, spot the sun.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="wrap" aria-labelledby="quizTitle">
+      <h2 id="quizTitle" class="sr">Try a quiz</h2>
+      <div data-reveal="zoom">
+        <p class="center" style="margin-bottom:-18px;position:relative;z-index:2"><span class="eyebrow" style="background:#fff">🧩 Try a 30-second quiz!</span></p>
+        <div id="homeQuiz"></div>
+      </div>
+      <p class="center" style="margin-top:30px"><a href="play.html" class="btn btn--grape">More games &amp; quizzes 🎮</a></p>
+    </section>
+
+    <!-- ============ SHORTS ============ -->
+    <section class="section shorts-sec" id="shorts" aria-labelledby="shortsTitle" style="margin-top:100px">
+      <div class="stars-bg" aria-hidden="true"></div>
+      <div class="wrap center" style="position:relative">
+        <p class="eyebrow eyebrow--light" data-reveal="pop">⚡ Shorts Universe</p>
+        <h2 id="shortsTitle" class="title title--light" data-reveal="up">Big ideas in 60 seconds</h2>
+        <p class="sub sub--light" data-reveal="up">Bite-sized climate surprises, just right for little attention spans.</p>
+      </div>
+      <div class="shorts-track" id="shortsTrack" tabindex="0" aria-label="Shorts, scroll sideways"></div>
+      <div class="track-nav">
+        <button type="button" data-track="-1" aria-label="Scroll left">◀</button>
+        <button type="button" data-track="1" aria-label="Scroll right">▶</button>
+      </div>
+    </section>
+
+    <!-- ============ NUMBERS ============ -->
+    <section class="section wrap" aria-label="CliDemy in numbers">
+      <div class="numbers" data-stagger="pop">
+        <div class="num"><b data-count="3" data-format="int">0</b><span>Miniature Worlds</span></div>
+        <div class="num"><b data-count="15" data-format="int">0</b><span>Cartoon episodes</span></div>
+        <div class="num"><b><span data-count="30" data-format="int">0</span>s</b><span>Quick quizzes</span></div>
+        <div class="num"><b><span data-count="8" data-format="int">0</span></b><span>Badges to collect</span></div>
+      </div>
+    </section>
+
+    <!-- ============ PARENTS ============ -->
+    <section class="wrap split" aria-labelledby="parentsTitle" style="padding-bottom:100px">
+      <div class="sticky-col" data-reveal="left">
+        <p class="eyebrow">👪 For Parents &amp; Teachers</p>
+        <h2 id="parentsTitle" class="title">Why families choose CliDemy</h2>
+        <p class="sub">Climate change can feel big and worrying. CliDemy gives children the opposite feeling: curiosity, hope, and the confidence that they can help.</p>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px">
+          <a href="parents.html" class="btn btn--ink">Parent dashboard</a>
+          <a href="about.html" class="btn btn--ghost">Our story</a>
+        </div>
+      </div>
+      <div class="pgrid" data-stagger="up">
+        <div class="pcard"><span>💡</span><h3>Hopeful, not scary</h3><p>No doom and gloom. Children learn about real solutions like solar power, batteries and recycling.</p></div>
+        <div class="pcard"><span>🔬</span><h3>Grounded in real science</h3><p>Every episode is built on real evidence, explained in simple words and bright pictures.</p></div>
+        <div class="pcard"><span>⏱️</span><h3>Screen-time smart</h3><p>Short episodes plus a built-in screen-time buddy that reminds kids to take a planet break.</p></div>
+        <div class="pcard"><span>📈</span><h3>See their progress</h3><p>Stars, badges and episodes watched, all saved privately on your own device.</p></div>
+        <div class="pcard"><span>🏫</span><h3>Classroom-friendly</h3><p>Discussion prompts and printable missions for science, EVS and nature lessons.</p></div>
+        <div class="pcard"><span>🇮🇳</span><h3>Made in Chennai</h3><p>Created in India by Team CliDemy, for curious children everywhere.</p></div>
+      </div>
+    </section>
+
+    <!-- ============ MISSION ============ -->
+    <section class="mission" aria-labelledby="missionTitle">
+      <div class="wrap mission__inner">
+        <div class="mission__globe" aria-hidden="true">🌏</div>
+        <div data-reveal="right">
+          <p class="eyebrow eyebrow--light">Our big mission</p>
+          <h2 id="missionTitle">1 billion climate heroes by 2030</h2>
+          <p>We want to bring fun, hopeful climate learning to a billion people, and every hero starts small. Your little explorer can be one of them!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ JOIN ============ -->
+    <section class="section wrap" aria-labelledby="joinTitle">
+      <div class="join-card" data-reveal="tilt">
+        <div>
+          <h2 id="joinTitle">Join the Climate Heroes Club 🦸</h2>
+          <p>Grown-ups: get new episodes and simple at-home planet missions in your inbox.</p>
+        </div>
+        <form class="form-row" id="joinForm" novalidate>
+          <label for="email" class="sr">Parent's email</label>
+          <input type="email" id="email" name="email" placeholder="parent@email.com" required autocomplete="email" />
+          <button class="btn btn--ink" type="submit">Join free</button>
+          <p class="form-msg" id="joinMsg" aria-live="polite"></p>
+        </form>
+        <a class="btn btn--ghost" style="justify-self:start" href="https://www.youtube.com/@CliDemy?sub_confirmation=1" target="_blank" rel="noopener"><span class="yt">▶</span> Subscribe on YouTube</a>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>
