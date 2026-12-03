@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>For Parents &amp; Teachers – CliDemy</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="Track your child's progress, set a screen-time buddy, and find classroom ideas and printable planet missions." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="parents">
+  <main id="main">
+    <section class="page-hero" style="--ph:linear-gradient(160deg,#FFE59E,#FFF6D6)">
+      <span class="deco" style="top:20%;left:8%">📚</span><span class="deco" style="top:58%;right:9%;animation-delay:-2s">🍎</span>
+      <div class="wrap">
+        <div class="page-hero__emoji">👪</div>
+        <h1>For Parents &amp; <span class="rainbow">Teachers</span></h1>
+        <p class="sub">Hopeful, science-based climate learning, plus simple tools to guide screen time and see what your child is learning.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px">
+          <a href="#dashboard" class="btn btn--ink">📈 Progress dashboard</a>
+          <a href="#teachers" class="btn btn--ghost">🏫 For teachers</a>
+          <a href="#faq" class="btn btn--ghost">❓ FAQ</a>
+        </div>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60c120 40 240 40 360 10S600 0 720 30s240 60 360 40 240-40 360-20v70H0z"/>
+      </svg>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="section wrap" id="dashboard" aria-labelledby="dashTitle" style="padding-top:30px">
+      <div class="center" style="margin-bottom:34px">
+        <p class="eyebrow" data-reveal="pop">📈 Your explorer</p>
+        <h2 id="dashTitle" class="title" data-reveal="up">Progress at a glance</h2>
+        <p class="sub" data-reveal="up">Everything is saved privately in this browser. No account, nothing sent anywhere.</p>
+      </div>
+      <div class="dash">
+        <div class="panel" data-reveal="left">
+          <h3>🏅 <span id="dName">Your explorer</span>'s progress</h3>
+          <div class="dash__stats">
+            <div><b data-stars>0</b><small>⭐ Stars</small></div>
+            <div><b id="dEps">0</b><small>🎬 Episodes</small></div>
+            <div><b id="dBadges">0</b><small>🏅 Badges</small></div>
+          </div>
+          <div id="dWorlds"></div>
+          <p style="margin-top:14px;font-weight:700">🌻 Missions completed: <b id="dMissions">0</b></p>
+          <button class="btn btn--ghost btn--sm" id="resetBtn" style="margin-top:18px">↺ Reset progress</button>
+        </div>
+        <div style="display:grid;gap:26px">
+          <form class="panel" id="nameForm" data-reveal="right">
+            <h3>👧 Explorer's name</h3>
+            <p>Riya will greet your child by name.</p>
+            <div class="field"><label for="kidName">First name or nickname</label>
+              <input class="input" id="kidName" maxlength="20" placeholder="e.g. Aarav" autocomplete="off" /></div>
+            <button class="btn btn--sun btn--sm" style="margin-top:14px">Save name</button>
+          </form>
+          <div class="panel" data-reveal="right">
+            <h3>⏳ Screen-time buddy</h3>
+            <p>Pick a time. When it runs out, Riya gently suggests a planet break, on any CliDemy page.</p>
+            <div class="timer-opts">
+              <button class="chip" data-min="10">10 min</button>
+              <button class="chip" data-min="15">15 min</button>
+              <button class="chip" data-min="20">20 min</button>
+              <button class="chip" data-min="30">30 min</button>
+              <button class="chip" data-min="0">Off</button>
+            </div>
+            <p id="timerState" style="margin-top:12px;font-weight:800"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- APPROACH + AGE GUIDE -->
+    <section class="section" style="background:#fff;border-radius:60px" aria-labelledby="ageTitle">
+      <div class="wrap">
+        <div class="center">
+          <p class="eyebrow" data-reveal="pop">🌱 Our approach</p>
+          <h2 id="ageTitle" class="title" data-reveal="up">Made for little minds</h2>
+          <p class="sub" data-reveal="up">CliDemy focuses on <b>solutions, not scares</b>: tiny microbes that recycle, sunshine that powers cities, cars that don't smoke.</p>
+        </div>
+        <div data-reveal="up" style="overflow-x:auto">
+          <table class="age-table">
+            <thead><tr><th></th><th>🌱 Little Sprouts (3–5)</th><th>🔭 Young Explorers (6–8)</th></tr></thead>
+            <tbody>
+              <tr><td>Best start</td><td>60-second Shorts</td><td>Full world episodes</td></tr>
+              <tr><td>Session length</td><td>5–10 minutes, watched together</td><td>10–20 minutes, with a grown-up nearby</td></tr>
+              <tr><td>Games</td><td>Memory Match (easy), read-aloud quizzes</td><td>Sort It!, world quizzes, Memory Match (tricky)</td></tr>
+              <tr><td>Missions</td><td>Spot the sun, water a plant, save a peel</td><td>Sort waste, count EVs, switch-off patrol</td></tr>
+              <tr><td>Talk about</td><td>“What made you smile?”</td><td>“How could our home use less energy?”</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEACHERS -->
+    <section class="section wrap" id="teachers" aria-labelledby="teachTitle">
+      <p class="eyebrow" data-reveal="pop">🏫 For teachers</p>
+      <h2 id="teachTitle" class="title" data-reveal="up">Use CliDemy in class</h2>
+      <p class="sub" data-reveal="up">Play an episode as a 5-minute lesson hook for science, EVS or nature studies, then use these prompts.</p>
+      <div class="teach" data-stagger="up">
+        <article class="w-forest"><h3>🦠 Microbes Forest</h3><p><b>Big idea:</b> tiny living things recycle waste.</p>
+          <ul><li>Where does food go after we throw it away?</li><li>Start a class compost jar and watch it change.</li><li>Draw your own microbe superhero.</li></ul></article>
+        <article class="w-solar"><h3>☀️ Solar City</h3><p><b>Big idea:</b> sunlight can become electricity.</p>
+          <ul><li>Which things in our classroom use electricity?</li><li>Shadow-tracking: where is the sun at 9am vs 12pm?</li><li>Design a sunny rooftop for the school.</li></ul></article>
+        <article class="w-ev"><h3>⚡ EV Street</h3><p><b>Big idea:</b> vehicles can run on clean electricity.</p>
+          <ul><li>How did you travel to school today?</li><li>Make a tally chart of vehicles outside.</li><li>What else runs on batteries?</li></ul></article>
+      </div>
+      <p style="margin-top:26px" data-reveal="up">Want to bring CliDemy to your school? <a href="about.html#contact"><b>Get in touch with the team →</b></a></p>
+    </section>
+
+    <!-- PRINTABLES -->
+    <section class="section wrap" id="printables" aria-labelledby="printTitle" style="padding-top:0">
+      <div class="game__head">
+        <div>
+          <p class="eyebrow">🖨️ Printables</p>
+          <h2 id="printTitle" class="title" style="font-size:2.4rem">Planet mission cards</h2>
+        </div>
+        <button class="btn btn--sun no-print" id="printBtn">🖨️ Print mission cards</button>
+      </div>
+      <div class="printables" id="printables-grid" data-stagger="up"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section wrap" id="faq" aria-labelledby="faqTitle" style="padding-top:0">
+      <div class="center">
+        <p class="eyebrow" data-reveal="pop">❓ Questions</p>
+        <h2 id="faqTitle" class="title" data-reveal="up">Frequently asked</h2>
+      </div>
+      <div class="faq" data-stagger="up">
+        <details><summary>Is CliDemy free?</summary><p>Yes. All CliDemy episodes and Shorts are free to watch on the CliDemy YouTube channel, and the games on this site are free to play.</p></details>
+        <details><summary>What age is CliDemy for?</summary><p>This site is designed for children aged 3–8, with a “Little Sprouts” path (3–5) and a “Young Explorers” path (6–8). Older children enjoy the episodes too.</p></details>
+        <details><summary>Will climate topics worry my child?</summary><p>CliDemy is built around hope and solutions. Children meet helpful microbes, sunshine power and clean cars, and learn small things they can do. There's no doom and gloom.</p></details>
+        <details><summary>Does this site collect my child's data?</summary><p>No account is needed. Stars, badges, the explorer's name and timer settings are stored only in this browser (local storage). You can wipe them any time with “Reset progress”.</p></details>
+        <details><summary>Why do videos open on YouTube?</summary><p>CliDemy publishes its episodes on YouTube. Because YouTube may suggest other videos afterwards, we recommend watching together with younger children.</p></details>
+        <details><summary>Can I use CliDemy in my classroom?</summary><p>Absolutely! Use the teacher prompts above, print the mission cards, and email <a href="mailto:hello@clidemy.com">hello@clidemy.com</a> to talk about school partnerships.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/parents.js"></script>
+</body>
+</html>
