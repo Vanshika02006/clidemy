@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>World – CliDemy</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="Explore a CliDemy Miniature World: episodes, fun facts, a quiz and planet missions." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="world">
+  <main id="main" class="world-page">
+    <section class="page-hero wd-hero">
+      <div class="wrap wd-hero__grid">
+        <div>
+          <a href="worlds.html" class="chip" style="text-decoration:none;display:inline-block;margin-bottom:18px">⬅ All worlds</a>
+          <p class="eyebrow" id="wdTag" style="display:flex;width:max-content"></p>
+          <h1 id="wdName"></h1>
+          <p class="sub" id="wdAbout"></p>
+          <button class="read-aloud" id="wdSay">🔊 Read it to me</button>
+          <div class="wd-hero__stats">
+            <div class="ring" id="wdRing"><b><span id="wdDone">0</span>/<span id="wdTotal">0</span><small>watched</small></b></div>
+            <a href="#episodes" class="btn btn--world btn--lg">▶ Start watching</a>
+          </div>
+        </div>
+        <div class="wd-hero__scene" id="wdScene" data-parallax="-0.06"></div>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60c120 40 240 40 360 10S600 0 720 30s240 60 360 40 240-40 360-20v70H0z" fill="#FFF8EC"/>
+      </svg>
+    </section>
+
+    <section class="section wrap" id="episodes" aria-labelledby="epTitle" style="padding-top:40px">
+      <p class="eyebrow" data-reveal="pop">🎬 Episodes</p>
+      <h2 class="title" id="epTitle" data-reveal="up">Watch &amp; tick them off</h2>
+      <p class="sub" data-reveal="up">Each “Watch” button opens the episode on CliDemy's YouTube channel. Come back and tap <b>I watched it!</b> to earn a star ⭐</p>
+      <ol class="episode-list" id="epList" data-stagger="left"></ol>
+    </section>
+
+    <section class="section" style="background:#fff;border-radius:60px" aria-labelledby="factTitle">
+      <div class="wrap">
+        <div class="center">
+          <p class="eyebrow" data-reveal="pop">💡 Wow facts</p>
+          <h2 class="title" id="factTitle" data-reveal="up">Did you know?</h2>
+        </div>
+        <div class="facts" id="facts" data-stagger="pop"></div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="wqTitle">
+      <div class="center" style="margin-bottom:30px">
+        <p class="eyebrow" data-reveal="pop">🧩 World quiz</p>
+        <h2 class="title" id="wqTitle" data-reveal="up">How much do you remember?</h2>
+      </div>
+      <div id="worldQuiz" data-reveal="zoom"></div>
+    </section>
+
+    <section class="section wrap split" aria-labelledby="misTitle" style="padding-top:20px">
+      <div>
+        <p class="eyebrow" data-reveal="pop">🌻 Planet missions</p>
+        <h2 class="title" id="misTitle" data-reveal="up">Try it at home!</h2>
+        <p class="sub" data-reveal="up">Do a mission with a grown-up, then tick it off for a star.</p>
+        <ul class="mission-list" id="missions" data-stagger="up"></ul>
+      </div>
+      <div class="badge-card" data-reveal="right">
+        <div class="badge-medal" id="medal"></div>
+        <h3 style="font-size:1.8rem" id="badgeName"></h3>
+        <p class="sub" style="margin:8px auto 0" id="badgeHow"></p>
+        <a href="play.html#passport" class="btn btn--ghost" style="margin-top:20px">See my passport 🏅</a>
+      </div>
+    </section>
+
+    <section class="wrap" style="padding-bottom:40px" aria-labelledby="nextTitle">
+      <h2 class="title center" id="nextTitle" data-reveal="up" style="font-size:2.2rem">Visit another world</h2>
+      <div class="next-worlds" id="nextWorlds" data-stagger="up"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/world.js"></script>
+</body>
+</html>
