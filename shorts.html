@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shorts Universe – CliDemy</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="Bite-sized climate surprises in 60 seconds or less, from CliDemy." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="shorts">
+  <main id="main">
+    <section class="page-hero" style="--ph:linear-gradient(160deg,#1F2A44,#4B57A0);color:#fff">
+      <div class="stars-bg" aria-hidden="true" style="position:absolute;inset:0;background-image:radial-gradient(2px 2px at 20% 30%,#fff,transparent),radial-gradient(2px 2px at 70% 20%,#fff,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff,transparent),radial-gradient(2px 2px at 85% 60%,#fff,transparent);animation:twinkle 4s infinite"></div>
+      <span class="deco" style="top:20%;left:10%">🪐</span><span class="deco" style="top:60%;right:10%;animation-delay:-2s">🚀</span>
+      <div class="wrap" style="position:relative">
+        <div class="page-hero__emoji">⚡</div>
+        <h1>Shorts <span class="rainbow">Universe</span></h1>
+        <p class="sub" style="color:#E9F4FF">Bite-sized climate surprises in 60 seconds or less, perfect for little attention spans.</p>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60c120 40 240 40 360 10S600 0 720 30s240 60 360 40 240-40 360-20v70H0z"/>
+      </svg>
+    </section>
+
+    <section class="wrap" aria-labelledby="spotTitle">
+      <div class="spotlight" data-reveal="zoom">
+        <div id="spotCard"></div>
+        <div>
+          <p class="eyebrow">🌟 Short of the day</p>
+          <h2 id="spotTitle" class="title" style="font-size:2.4rem"></h2>
+          <p class="sub">Can't decide? Let Riya pick one for you!</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:22px">
+            <button class="btn btn--grape" id="surprise">🎲 Surprise me!</button>
+            <a class="btn btn--ghost" href="https://www.youtube.com/@CliDemy/shorts" target="_blank" rel="noopener"><span class="yt">▶</span> All Shorts</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="allTitle">
+      <div class="game__head">
+        <h2 id="allTitle" class="title" style="font-size:2.4rem">All Shorts</h2>
+        <div class="chips" role="group" aria-label="Filter shorts">
+          <button class="chip is-active" data-cat="all">✨ All</button>
+          <button class="chip" data-cat="nature">🌿 Nature</button>
+          <button class="chip" data-cat="energy">⚡ Energy</button>
+          <button class="chip" data-cat="data">📊 Data</button>
+        </div>
+      </div>
+      <div class="shorts-grid" id="shortsGrid"></div>
+      <p class="sub center" style="margin:40px auto 0">Each card opens the Short on CliDemy's YouTube channel. 👪 Grown-ups: YouTube may show other videos afterwards, so watch together.</p>
+    </section>
+  </main>
+
+  <script type="module" src="js/shorts.js"></script>
+</body>
+</html>

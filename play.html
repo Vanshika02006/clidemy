@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Play &amp; Learn – CliDemy</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="Climate games for kids: quizzes, memory match, waste sorting and an explorer passport full of badges." />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="play">
+  <main id="main">
+    <section class="page-hero" style="--ph:linear-gradient(160deg,#C9B8FF,#F2EDFF)">
+      <span class="deco" style="top:18%;left:8%">🧩</span><span class="deco" style="top:60%;left:14%;animation-delay:-2s">⭐</span>
+      <span class="deco" style="top:22%;right:10%;animation-delay:-1s">♻️</span><span class="deco" style="top:62%;right:8%;animation-delay:-3s">🧠</span>
+      <div class="wrap">
+        <div class="page-hero__emoji">🎮</div>
+        <h1>Play &amp; <span class="rainbow">Learn!</span></h1>
+        <p class="sub">Games that make planet science stick. Every win earns stars ⭐ for your Explorer Passport.</p>
+        <nav class="game-tabs" aria-label="Games" data-stagger="pop">
+          <a href="#quiz"><span>🧩</span>Quiz</a>
+          <a href="#memory"><span>🧠</span>Memory Match</a>
+          <a href="#sort"><span>♻️</span>Sort It!</a>
+          <a href="#passport"><span>🏅</span>My Passport</a>
+        </nav>
+      </div>
+      <svg class="wave-bottom" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60c120 40 240 40 360 10S600 0 720 30s240 60 360 40 240-40 360-20v70H0z"/>
+      </svg>
+    </section>
+
+    <!-- QUIZ -->
+    <section class="section wrap" id="quiz" aria-labelledby="qTitle" style="padding-top:40px">
+      <div class="game__head">
+        <h2 id="qTitle" class="title" style="font-size:2.4rem">🧩 Climate Quiz</h2>
+        <div class="chips" role="group" aria-label="Choose a topic">
+          <button class="chip is-active" data-topic="mixed">🌍 Mixed</button>
+          <button class="chip" data-topic="forest">🦠 Forest</button>
+          <button class="chip" data-topic="solar">☀️ Solar</button>
+          <button class="chip" data-topic="ev">⚡ EV</button>
+        </div>
+      </div>
+      <div id="playQuiz" data-reveal="zoom"></div>
+    </section>
+
+    <!-- MEMORY -->
+    <section class="section wrap" id="memory" aria-labelledby="mTitle" style="padding-top:0">
+      <div class="game" data-reveal="up">
+        <div class="game__head">
+          <div>
+            <h2 id="mTitle">🧠 Memory Match</h2>
+            <p class="sub" style="margin-top:4px">Flip two cards. Find all the planet pairs!</p>
+          </div>
+          <div class="chips" role="group" aria-label="Difficulty">
+            <button class="chip is-active" data-level="4">🌱 Easy (3–5)</button>
+            <button class="chip" data-level="8">🔭 Tricky (6–8)</button>
+          </div>
+        </div>
+        <div class="memory" id="memoryBoard"></div>
+        <div class="game__status">
+          <span>🔄 Moves: <b id="mMoves">0</b></span>
+          <span>✅ Pairs: <b id="mPairs">0</b></span>
+          <button class="btn btn--ghost btn--sm" id="mReset">↺ New game</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SORT -->
+    <section class="section wrap" id="sort" aria-labelledby="sTitle" style="padding-top:0">
+      <div class="game" data-reveal="up">
+        <div class="game__head">
+          <div>
+            <h2 id="sTitle">♻️ Sort It!</h2>
+            <p class="sub" style="margin-top:4px">Tap a thing, then tap the right bin (or drag it!). Help Dr. Root keep the planet tidy.</p>
+          </div>
+          <button class="read-aloud" data-say="Sort it! Tap a thing, then tap the right bin. Food and leaves go in compost. Bottles, cans and paper go in recycle. Batteries need a special drop off.">🔊 How to play</button>
+        </div>
+        <div class="sort-items" id="sortItems" aria-label="Things to sort"></div>
+        <p class="quiz__feedback" id="sortMsg" aria-live="polite" style="color:var(--ink);text-align:center"></p>
+        <div class="bins">
+          <button class="bin compost" data-bin="compost"><span>🌱</span>Compost<small>food scraps &amp; leaves</small><i class="count" hidden></i></button>
+          <button class="bin recycle" data-bin="recycle"><span>♻️</span>Recycle<small>bottles, cans &amp; paper</small><i class="count" hidden></i></button>
+          <button class="bin special" data-bin="special"><span>🔋</span>Special drop-off<small>batteries &amp; gadgets</small><i class="count" hidden></i></button>
+        </div>
+        <div class="game__status"><button class="btn btn--ghost btn--sm" id="sReset">↺ Play again</button></div>
+      </div>
+    </section>
+
+    <!-- PASSPORT -->
+    <section class="section wrap" id="passport" aria-labelledby="pTitle" style="padding-top:0">
+      <div class="passport" data-reveal="tilt">
+        <div class="passport__head">
+          <div>
+            <p class="eyebrow eyebrow--light">🛂 Explorer Passport</p>
+            <h2 id="pTitle"><span id="pName">Explorer</span>'s badges</h2>
+          </div>
+          <div class="passport__stars">⭐ <span data-stars>0</span></div>
+        </div>
+        <div class="badges" id="badges"></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/play.js"></script>
+</body>
+</html>
