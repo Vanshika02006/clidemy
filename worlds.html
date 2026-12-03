@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Miniature Worlds – CliDemy</title>
+  <meta name="author" content="Vanshika Munjal" />
+  <meta name="description" content="Fly across CliDemy's Miniature Worlds in 3D: Microbes Forest, Solar City and EV Street." />
+  <meta name="theme-color" content="#9ADCFF" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body data-page="worlds">
+  <main id="main">
+    <!-- 3D scroll flight -->
+    <section class="flight" id="flight" aria-label="3D map of the Miniature Worlds">
+      <div class="flight__stage">
+        <div class="islands3d" id="islands3d" role="img" aria-label="Three floating islands: a forest with friendly microbes, a solar-powered city with a smiling sun, and a street with electric cars."></div>
+        <div class="flight__fallback" aria-hidden="true">🏝️</div>
+        <p class="flight__tip">🖱️ Scroll to fly · tap an island to visit</p>
+
+        <div class="chapters">
+          <article class="chapter chapter--center is-active" data-ch="0">
+            <p class="eyebrow">🗺️ The CliDemy Map</p>
+            <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Welcome to the <span class="rainbow">Miniature Worlds!</span></h1>
+            <p>Three magical islands, each full of cartoon adventures. Scroll down and Riya will fly you there!</p>
+            <button class="read-aloud" data-say="Welcome to the Miniature Worlds! Scroll down and I'll fly you to each island.">🔊 Hear Riya</button>
+          </article>
+          <article class="chapter w-forest" data-ch="1">
+            <p class="eyebrow">🦠 Island 1</p>
+            <h2>Microbes Forest</h2>
+            <div class="meta"><span>🎬 6 episodes</span><span>Living Biome</span></div>
+            <p>Meet the teeny-tiny cleanup crew that turns leftover food into clean biogas!</p>
+            <a class="btn btn--world" href="world.html?w=forest">Visit Microbes Forest ➜</a>
+          </article>
+          <article class="chapter chapter--right w-solar" data-ch="2">
+            <p class="eyebrow">☀️ Island 2</p>
+            <h2>Solar City</h2>
+            <div class="meta"><span>🎬 4 episodes</span><span>Power Biome</span></div>
+            <p>A whole city powered by sunshine. Peek inside a solar panel!</p>
+            <a class="btn btn--world" href="world.html?w=solar">Visit Solar City ➜</a>
+          </article>
+          <article class="chapter w-ev" data-ch="3">
+            <p class="eyebrow">⚡ Island 3</p>
+            <h2>EV Street</h2>
+            <div class="meta"><span>🎬 5 episodes</span><span>Mobility Biome</span></div>
+            <p>Zoom along with electric cars that plug in to charge and never puff smoke.</p>
+            <a class="btn btn--world" href="world.html?w=ev">Visit EV Street ➜</a>
+          </article>
+          <article class="chapter chapter--center" data-ch="4">
+            <p class="eyebrow">🎉 You flew over every world!</p>
+            <h2>Where shall we land?</h2>
+            <p>Pick a world below, or try a game to earn your first stars.</p>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
+              <a class="btn btn--sun" href="#pick">Pick a world ⬇</a>
+              <a class="btn btn--grape" href="play.html">Play a game 🎮</a>
+            </div>
+          </article>
+        </div>
+
+        <nav class="flight__dots" aria-label="Jump to island">
+          <button data-go="0" aria-label="Overview" class="is-active"></button>
+          <button data-go="1" aria-label="Microbes Forest"></button>
+          <button data-go="2" aria-label="Solar City"></button>
+          <button data-go="3" aria-label="EV Street"></button>
+          <button data-go="4" aria-label="All worlds"></button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- World cards -->
+    <section class="section" id="pick" aria-labelledby="pickTitle">
+      <div class="wrap">
+        <div class="center">
+          <p class="eyebrow" data-reveal="pop">🧭 Pick a world</p>
+          <h2 id="pickTitle" class="title" data-reveal="up">Every world, one tap away</h2>
+          <p class="sub" data-reveal="up">Watch every episode in a world to win its badge for your Explorer Passport.</p>
+        </div>
+        <div class="world-grid" id="worldGrid" data-stagger="tilt"></div>
+      </div>
+    </section>
+
+    <!-- How a world works -->
+    <section class="wrap center" style="padding-bottom:60px" aria-labelledby="insideTitle">
+      <p class="eyebrow" data-reveal="pop">🔎 Inside every world</p>
+      <h2 id="insideTitle" class="title" data-reveal="up">What you'll find</h2>
+      <div class="pgrid pgrid--4" data-stagger="up">
+        <div class="pcard"><span>🎬</span><h3>Episodes</h3><p>Short cartoons with Riya and Dr. Root. Tick them off as you watch.</p></div>
+        <div class="pcard"><span>💡</span><h3>Fun facts</h3><p>Wow-facts Riya can read out loud.</p></div>
+        <div class="pcard"><span>🧩</span><h3>World quiz</h3><p>30-second questions with big picture answers.</p></div>
+        <div class="pcard"><span>🌻</span><h3>Missions</h3><p>Little things to try at home and win stars.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/worlds.js"></script>
+</body>
+</html>
